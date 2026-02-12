@@ -1,0 +1,11 @@
+{
+  "server": {
+    "port": 4723,
+    "use-plugins": ["device-farm"],
+    "plugin": {
+      "device-farm": {
+        "platform": "android"
+      }
+    }
+  }
+}
